@@ -1,0 +1,35 @@
+# Build directories and outputs
+build/
+target/
+dist/
+*.tar.gz
+*.zip
+
+# Compiled binaries and libraries
+*.dll
+*.lib
+*.exp
+*.pdb
+*.so
+*.dylib
+*.a
+*.exe
+
+# Upstream cloned sources and cached model data
+upstream/
+.model_cache/
+*.pth
+
+# Python caches and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS and Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+.idea/
+.vscode/
