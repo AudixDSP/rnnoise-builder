@@ -117,9 +117,14 @@ git push origin v1.0.0
 
 ---
 
-## Upstream, Releases & License
+## Upstream & Releases
 
 - **Releases:** [AudixDSP/rnnoise-builder Releases](https://github.com/AudixDSP/rnnoise-builder/releases)
 - **Upstream Repository:** [xiph/rnnoise](https://github.com/xiph/rnnoise)
 - **Author:** Jean-Marc Valin / Xiph.Org Foundation
-- **License:** 3-Clause BSD License
+- **Upstream License:** 3-Clause BSD License
+
+## License
+
+Build scripts and CI workflows in this repository are licensed under the [MIT License](./LICENSE).  
+Upstream RNNoise retains its original **3-Clause BSD License**.
